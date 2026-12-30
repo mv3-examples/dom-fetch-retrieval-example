@@ -1,3 +1,45 @@
+No-Claude Addendum (Version 1.0)
+
+This repository is licensed under the Mozilla Public License Version 2.0, 
+together with the following No-Claude Addendum (the "Addendum").
+In case of conflict between the AGPL and this Addendum, this Addendum controls
+solely with respect to the prohibitions below.
+
+1. Prohibited Parties and Uses.
+
+Notwithstanding any other provision of this license, no permission or license is
+granted to Anthropic PBC, its subsidiaries, affiliates, successors, or assigns
+(collectively, "Anthropic"), or to any person or entity acting on Anthropic's
+behalf or for Anthropic's benefit, to use, copy, reproduce, modify, adapt,
+translate, merge, publish, distribute, sublicense, sell, rent, host, execute,
+display, perform, train on, fine-tune on, evaluate, benchmark, test, reverse
+engineer, or otherwise exploit this software, its source code, documentation,
+or any derivative work thereof (collectively, the "Software"), in whole or in
+part:
+
+(a) in connection with Anthropic or any Anthropic product or service,
+    including Claude, Claude Code, Claude Desktop, Claude for Android, the
+    Claude API, or any model, agent, tool, or automation powered by them;
+(b) to develop, train, fine-tune, evaluate, test, benchmark, improve, or
+    operate Claude or any other Anthropic model, product, or service;
+(c) by any employee, contractor, officer, director, agent, or representative
+    of Anthropic acting in that capacity; or
+(d) for the purpose of developing, improving, or operating any product or
+    service that is owned or controlled by Anthropic.
+
+2. No Implied License. No license or other right is granted by implication,
+estoppel, exhaustion, or otherwise to any prohibited party or prohibited use.
+
+3. Termination. Any use of the Software in violation of this Addendum is a
+material breach of the license and automatically terminates all rights and
+licenses granted to the violating party under the AGPL and this Addendum.
+
+4. Preservation. Any permitted redistribution of the Software or a derivative
+work must retain this Addendum together with the full AGPL text.
+
+5. Severability. If any provision of this Addendum is held unenforceable, the
+remaining provisions remain in full force and effect.
+
 Mozilla Public License Version 2.0
 ==================================
 
